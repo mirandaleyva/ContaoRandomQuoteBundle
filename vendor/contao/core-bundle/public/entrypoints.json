@@ -1,0 +1,30 @@
+{
+  "entrypoints": {
+    "backend": {
+      "css": [
+        "/bundles/contaocore/backend.ec3f59b2.css"
+      ],
+      "js": [
+        "/bundles/contaocore/backend.6544d48e.js"
+      ]
+    },
+    "navigation": {
+      "css": [
+        "/bundles/contaocore/navigation.54bbedc9.css"
+      ],
+      "js": [
+        "/bundles/contaocore/navigation.742f2632.js"
+      ]
+    },
+    "passkey_login": {
+      "js": [
+        "/bundles/contaocore/passkey_login.6dc9446a.js"
+      ]
+    },
+    "passkey_create": {
+      "js": [
+        "/bundles/contaocore/passkey_create.59ea0d4e.js"
+      ]
+    }
+  }
+}

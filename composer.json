@@ -1,0 +1,23 @@
+{
+  "require-dev": {
+    "contao/core-bundle": "^5.0",
+    "contao/manager-plugin": "^2.0",
+    "symfony/http-foundation": "^6.3 || ^7.0"
+  },
+  "type": "contao-bundle",
+  "autoload": {
+    "psr-4": {
+      "Mirandaleyva\\ContaoRandomQuoteBundle\\": "src/"
+    }
+  },
+  "extra": {
+    "contao-manager-plugin": "Mirandaleyva\\ContaoRandomQuoteBundle\\ContaoManager\\Plugin"
+  },
+  "config": {
+    "allow-plugins": {
+      "contao-components/installer": true,
+      "php-http/discovery": true,
+      "contao/manager-plugin": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+<?php
+
+namespace MirandaLeyva\ContaoRandomQuoteBundle;
+
+use Symfony\Component\DependencyInjection\ContainerBuilder;
+use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigurator;
+use Symfony\Component\HttpKernel\Bundle\AbstractBundle;
+
+class ContaoRandomQuoteBundle extends AbstractBundle
+{
+  public function leadExtension(
+    array $config,
+    ContainerConfigurator $container,
+    ContainerBuilder $builder,
+  ): void {
+    $container->import(__DIR__ . '/../config/services.yaml');
+  }
+}

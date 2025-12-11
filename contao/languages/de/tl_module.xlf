@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file source-language="de" datatype="plaintext" original="tl_module">
+    <body>
+      <!-- Label del campo random_quote_text -->
+      <trans-unit id="tl_module.random_quote_text.0">
+        <source>Zitat</source>
+      </trans-unit>
+      <trans-unit id="tl_module.random_quote_text.1">
+        <source>Geben Sie das Zitat ein, das im Frontend angezeigt werden soll.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

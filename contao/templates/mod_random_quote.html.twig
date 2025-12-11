@@ -1,0 +1,16 @@
+{# contao/templates/mod_random_quote.html.twig #}
+
+{% extends "@Contao/frontend_module.html.twig" %}
+
+{% block content %}
+  <div class="mod_random_quote">
+    {# headline estandar de Contao (puede venir como string o array) #}
+    {% if headline is not empty %}
+      <h2>{{ headline }}</h2>
+    {% endif %}
+
+    <blockquote>
+      {{ quote }}
+    </blockquote>
+  </div>
+{% endblock %}

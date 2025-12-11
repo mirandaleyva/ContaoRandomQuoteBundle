@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file source-language="de" datatype="plaintext" original="modules">
+    <body>
+      <!-- Nombre y descripción del módulo frontend -->
+      <trans-unit id="FMD.random_quote.0">
+        <source>Zufälliges Zitat</source>
+      </trans-unit>
+      <trans-unit id="FMD.random_quote.1">
+        <source>Zeigt ein zufälliges oder festes Zitat im Frontend an.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
