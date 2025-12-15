@@ -1,6 +1,6 @@
 <?php
 
-namespace Mirandaleyva\ContaoRandomQuoteBundle\ContaoManager;
+namespace MirandaLeyva\ContaoRandomQuoteBundle\ContaoManager;
 
 use Contao\CoreBundle\ContaoCoreBundle;
 use Contao\ManagerPlugin\Bundle\BundlePluginInterface;
