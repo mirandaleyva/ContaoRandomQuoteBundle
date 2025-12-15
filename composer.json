@@ -10,11 +10,11 @@
   },
   "autoload": {
     "psr-4": {
-      "Mirandaleyva\\ContaoRandomQuoteBundle\\": "src/"
+      "MirandaLeyva\\ContaoRandomQuoteBundle\\": "src/"
     }
   },
   "extra": {
-    "contao-manager-plugin": "Mirandaleyva\\ContaoRandomQuoteBundle\\ContaoManager\\Plugin"
+    "contao-manager-plugin": "MirandaLeyva\\ContaoRandomQuoteBundle\\ContaoManager\\Plugin"
   },
   "config": {
     "allow-plugins": {

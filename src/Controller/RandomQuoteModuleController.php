@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Mirandaleyva\ContaoRandomQuoteBundle\Controller;
+namespace MirandaLeyva\ContaoRandomQuoteBundle\Controller;
 
 use Contao\CoreBundle\Controller\FrontendModule\AbstractFrontendModuleController;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsFrontendModule;

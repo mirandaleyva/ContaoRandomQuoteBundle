@@ -1,6 +1,6 @@
 <?php
 
-namespace Mirandaleyva\ContaoRandomQuoteBundle;
+namespace MirandaLeyva\ContaoRandomQuoteBundle;
 
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigurator;
