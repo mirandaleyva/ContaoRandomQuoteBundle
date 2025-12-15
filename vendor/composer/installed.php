@@ -1,24 +1,15 @@
 <?php return array(
     'root' => array(
-        'name' => '__root__',
-        'pretty_version' => '1.0.0+no-version-set',
-        'version' => '1.0.0.0',
-        'reference' => null,
+        'name' => 'mirandaleyva/contao-random-quote-bundle',
+        'pretty_version' => 'dev-master',
+        'version' => 'dev-master',
+        'reference' => '08c114fa3c42c272f2d8849d919b3eb58990a7dd',
         'type' => 'contao-bundle',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
         'dev' => true,
     ),
     'versions' => array(
-        '__root__' => array(
-            'pretty_version' => '1.0.0+no-version-set',
-            'version' => '1.0.0.0',
-            'reference' => null,
-            'type' => 'contao-bundle',
-            'install_path' => __DIR__ . '/../../',
-            'aliases' => array(),
-            'dev_requirement' => false,
-        ),
         'ausi/slug-generator' => array(
             'pretty_version' => 'v1.1.1',
             'version' => '1.1.1.0',
@@ -630,6 +621,15 @@
             'install_path' => __DIR__ . '/../matthiasmullie/path-converter',
             'aliases' => array(),
             'dev_requirement' => true,
+        ),
+        'mirandaleyva/contao-random-quote-bundle' => array(
+            'pretty_version' => 'dev-master',
+            'version' => 'dev-master',
+            'reference' => '08c114fa3c42c272f2d8849d919b3eb58990a7dd',
+            'type' => 'contao-bundle',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
         ),
         'monolog/monolog' => array(
             'pretty_version' => '3.9.0',
