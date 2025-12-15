@@ -1,10 +1,13 @@
 {
+  "name": "mirandaleyva/contao-random-quote-bundle",
+  "type": "contao-bundle",
+  "description": "Random quote bundle for Contao",
+  "license": "MIT",
   "require-dev": {
     "contao/core-bundle": "^5.0",
     "contao/manager-plugin": "^2.0",
     "symfony/http-foundation": "^6.3 || ^7.0"
   },
-  "type": "contao-bundle",
   "autoload": {
     "psr-4": {
       "Mirandaleyva\\ContaoRandomQuoteBundle\\": "src/"
